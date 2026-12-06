@@ -1,0 +1,49 @@
+[
+  {
+    "id": "node_14984188601746874652",
+    "x": -1060,
+    "width": 960,
+    "height": 1440,
+    "label": "Sunbeam Valley - Design System",
+    "sourceAsset": "assets/canvas_node_node_14984188601746874652",
+    "type": "DESIGN_SYSTEM_INSTANCE"
+  },
+  {
+    "id": "node_12641990095480975944",
+    "sourceScreen": "projects/5762635906326306029/screens/node_12641990095480975944",
+    "x": 2448,
+    "width": 1280,
+    "height": 1024,
+    "label": "Main Gameplay HUD",
+    "type": "SCREEN_INSTANCE"
+  },
+  {
+    "id": "node_10208402561912300559",
+    "sourceScreen": "projects/5762635906326306029/screens/node_10208402561912300559",
+    "y": 1224,
+    "width": 1280,
+    "height": 1024,
+    "label": "Title / Start Menu",
+    "type": "SCREEN_INSTANCE"
+  },
+  {
+    "id": "node_14271685378848151643",
+    "sourceScreen": "projects/5762635906326306029/screens/node_14271685378848151643",
+    "x": 1380,
+    "y": 1224,
+    "width": 1280,
+    "height": 1024,
+    "label": "Village Market & Seed Shop",
+    "type": "SCREEN_INSTANCE"
+  },
+  {
+    "id": "node_15919964158758957870",
+    "sourceScreen": "projects/5762635906326306029/screens/node_15919964158758957870",
+    "x": 2760,
+    "y": 1224,
+    "width": 1280,
+    "height": 1024,
+    "label": "Backpack, Crafting & Farm Journal",
+    "type": "SCREEN_INSTANCE"
+  }
+]

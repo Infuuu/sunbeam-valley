@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cozy Farm — Title screen</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --ink:#2b1a0f; --ink-soft:#4a2f1c;
+    --cream:#f8ecd0; --cream-dark:#e3cf9f; --paper:#f3e2b8;
+    --wood:#8a5a33; --leaf:#5e8f3c; --sun:#ffc94a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#15100c;font-family:"VT323","Courier New",monospace;color:var(--ink)}
+  .stage{position:relative;width:1280px;height:720px;overflow:hidden;image-rendering:pixelated;user-select:none}
+  .stage img{image-rendering:pixelated}
+  .ground{position:absolute;inset:0;background:url("assets/stitch_sunbeam_valley_pixel_ui/tile_01/screen.png");background-size:150px auto}
+  .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,6,.42) 0%,rgba(20,12,6,.06) 34%,rgba(20,12,6,.05) 64%,rgba(20,12,6,.48) 100%)}
+  .spr{position:absolute;height:auto;filter:drop-shadow(0 6px 0 rgba(0,0,0,.25))}
+  /* clouds */
+  .cloud{position:absolute;background:#fff8e6;opacity:.85;box-shadow:0 6px 0 rgba(0,0,0,.08)}
+  /* logo */
+  .logo{position:absolute;left:50%;top:46px;transform:translateX(-50%);text-align:center;z-index:5}
+  .logo .farm{
+    font-family:"Pixelify Sans";font-weight:700;font-size:104px;line-height:.95;letter-spacing:4px;
+    color:#ffe08a;
+    text-shadow:
+      0 4px 0 #d99b22, 0 8px 0 #a86c14,
+      4px 0 0 #8a4a18, -4px 0 0 #8a4a18, 0 -4px 0 #8a4a18,
+      6px 6px 0 #5a3410, 10px 10px 0 rgba(0,0,0,.35);
+  }
+  .logo .valley{
+    display:inline-block;margin-top:12px;padding:6px 22px;
+    font-family:"Pixelify Sans";font-weight:700;font-size:26px;letter-spacing:6px;
+    color:#fff3cf;background:var(--wood);border:4px solid var(--ink);
+    box-shadow:inset 0 4px 0 rgba(255,255,255,.2),inset 0 -4px 0 rgba(0,0,0,.25),0 5px 0 rgba(0,0,0,.3);
+  }
+  .logo .tag{margin-top:14px;font-size:24px;color:#fff3cf;text-shadow:2px 2px 0 rgba(43,26,15,.8);letter-spacing:1px}
+  /* menu */
+  .menu{position:absolute;left:96px;top:360px;display:flex;flex-direction:column;gap:14px;z-index:5}
+  .btn{
+    width:300px;padding:12px 18px;text-align:left;
+    font-family:"Pixelify Sans";font-weight:600;font-size:26px;letter-spacing:1px;color:var(--ink);
+    background:linear-gradient(var(--cream),var(--paper));
+    border:4px solid var(--ink);
+    box-shadow:inset 0 4px 0 #fff7e0,inset 0 -4px 0 var(--cream-dark),0 6px 0 rgba(0,0,0,.35);
+    display:flex;align-items:center;gap:12px;cursor:pointer;
+  }
+  .btn .arrow{width:0;height:0;border-top:9px solid transparent;border-bottom:9px solid transparent;border-left:12px solid var(--wood);opacity:0}
+  .btn.sel{background:linear-gradient(#ffe9a8,#ffd76a);transform:translateX(6px)}
+  .btn.sel .arrow{opacity:1}
+  .btn small{margin-left:auto;font-family:"VT323";font-size:18px;color:var(--ink-soft);letter-spacing:0}
+  /* bottom bar */
+  .footer{position:absolute;left:0;right:0;bottom:0;height:56px;background:rgba(43,26,15,.72);border-top:4px solid rgba(43,26,15,.9);display:flex;align-items:center;justify-content:space-between;padding:0 24px;z-index:6}
+  .footer span{font-size:19px;color:#f1e2bd;letter-spacing:1px}
+  .footer .key{display:inline-block;background:#f1e2bd;color:#3a2414;padding:0 8px;border:2px solid #2b1a0f;margin-right:6px;font-size:16px}
+  .prompt{position:absolute;left:50%;bottom:78px;transform:translateX(-50%);font-size:22px;color:#fff3cf;text-shadow:2px 2px 0 rgba(43,26,15,.9);animation:blink 1.4s steps(2,end) infinite;z-index:5}
+  @keyframes blink{50%{opacity:.35}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="ground"></div>
+
+  <!-- scenery -->
+  <img class="spr" style="left:820px;top:300px;width:330px" src="assets/stitch_sunbeam_valley_pixel_ui/house_01/screen.png" alt="">
+  <img class="spr" style="left:1130px;top:420px;width:120px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_01/screen.png" alt="">
+  <img class="spr" style="left:520px;top:430px;width:110px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_09/screen.png" alt="">
+  <img class="spr" style="left:620px;top:380px;width:96px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_11/screen.png" alt="">
+  <img class="spr" style="left:40px;top:430px;width:96px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_15/screen.png" alt="">
+  <img class="spr" style="left:740px;top:470px;width:70px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_05/screen.png" alt="">
+  <img class="spr" style="left:1010px;top:560px;width:40px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_012/screen.png" alt="">
+  <img class="spr" style="left:1080px;top:590px;width:34px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_011/screen.png" alt="">
+  <img class="spr" style="left:940px;top:584px;width:34px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_083/screen.png" alt="">
+  <img class="spr" style="left:560px;top:560px;width:34px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_054/screen.png" alt="">
+  <div class="cloud" style="left:120px;top:120px;width:120px;height:26px"></div>
+  <div class="cloud" style="left:1040px;top:140px;width:90px;height:22px"></div>
+  <div class="cloud" style="left:700px;top:90px;width:70px;height:18px"></div>
+
+  <div class="shade"></div>
+
+  <!-- logo -->
+  <div class="logo">
+    <div class="farm">COZY FARM</div>
+    <div class="valley">SUNBEAM VALLEY</div>
+    <div class="tag">a tiny pixel farm adventure</div>
+  </div>
+
+  <!-- menu -->
+  <div class="menu">
+    <div class="btn sel"><span class="arrow"></span>New Game</div>
+    <div class="btn"><span class="arrow"></span>Continue <small>Spring · Day 12</small></div>
+    <div class="btn"><span class="arrow"></span>Options</div>
+    <div class="btn"><span class="arrow"></span>Credits</div>
+  </div>
+
+  <div class="prompt">press ENTER to start</div>
+
+  <div class="footer">
+    <span>COZY FARM · v0.1</span>
+    <span><span class="key">↑↓</span>select &nbsp;<span class="key">ENTER</span>confirm</span>
+    <span>made with Sunbeam Valley pixel assets</span>
+  </div>
+</div>
+</body>
+</html>

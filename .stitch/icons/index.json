@@ -1,0 +1,390 @@
+[
+  {
+    "hash": "bbe0a27ac3",
+    "label": "Health: 2.5 out of 4 hearts",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 421,
+    "svg": "<svg class=\"w-6 h-6\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                  <path d=\"M3 2h3v1h2V2h3v1h2v1h1v4h-1v2h-2v2H9v2H7v-2H5v-2H3V8H2V4h1V3z\" fill=\"#4A2C1D\"></path>\n                  <path d=\"M3 3h3v1h1v1h2V4h1V3h3v1h1v3h-1v2h-2v2H9v2H7v-2H5V9H3V7H2V4h1V3z\" fill=\"#C94A4A\"></path>\n                  <rect x=\"4\" y=\"4\" width=\"2\" height=\"2\" fill=\"#FFF3D6\"></rect>\n                </svg>"
+  },
+  {
+    "hash": "3e30d3a0f1",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 486,
+    "svg": "<svg class=\"w-6 h-6\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                  <path d=\"M3 2h3v1h2V2h3v1h2v1h1v4h-1v2h-2v2H9v2H7v-2H5v-2H3V8H2V4h1V3z\" fill=\"#4A2C1D\"></path>\n                  <path d=\"M3 3h3v1h1v1h1v8H7v-2H5V9H3V7H2V4h1V3z\" fill=\"#C94A4A\"></path>\n                  <path d=\"M8 5h1V4h1V3h3v1h1v3h-1v2h-2v2H9v2H8V5z\" fill=\"#A87440\"></path>\n                  <rect x=\"4\" y=\"4\" width=\"2\" height=\"2\" fill=\"#FFF3D6\"></rect>\n                </svg>"
+  },
+  {
+    "hash": "72b56c1e00",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 341,
+    "svg": "<svg class=\"w-6 h-6\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                  <path d=\"M3 2h3v1h2V2h3v1h2v1h1v4h-1v2h-2v2H9v2H7v-2H5v-2H3V8H2V4h1V3z\" fill=\"#4A2C1D\"></path>\n                  <path d=\"M3 3h3v1h1v1h2V4h1V3h3v1h1v3h-1v2h-2v2H9v2H7v-2H5V9H3V7H2V4h1V3z\" fill=\"#A87440\"></path>\n                </svg>"
+  },
+  {
+    "hash": "432c9ee665",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 743,
+    "svg": "<svg class=\"w-5 h-5\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                <rect x=\"3\" y=\"2\" width=\"10\" height=\"12\" fill=\"#F5E6C8\"></rect>\n                <rect x=\"2\" y=\"2\" width=\"1\" height=\"12\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"13\" y=\"2\" width=\"1\" height=\"12\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"3\" y=\"1\" width=\"10\" height=\"1\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"3\" y=\"14\" width=\"10\" height=\"1\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"5\" y=\"4\" width=\"6\" height=\"2\" fill=\"#C94A4A\"></rect>\n                <rect x=\"5\" y=\"8\" width=\"6\" height=\"1\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"5\" y=\"10\" width=\"4\" height=\"1\" fill=\"#4A2C1D\"></rect>\n              </svg>"
+  },
+  {
+    "hash": "5fd9ef5880",
+    "label": "Farm Map",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 471,
+    "svg": "<svg class=\"w-5 h-5\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                <rect x=\"2\" y=\"3\" width=\"4\" height=\"10\" fill=\"#E8A838\"></rect>\n                <rect x=\"6\" y=\"2\" width=\"4\" height=\"10\" fill=\"#F5E6C8\"></rect>\n                <rect x=\"10\" y=\"3\" width=\"4\" height=\"10\" fill=\"#5B9A47\"></rect>\n                <path d=\"M1 2h5v1h4V2h5v12h-5v-1H6v1H1V2zm1 1v10h3V3H2zm4 0v9h4V3H6zm5 1v9h3V4h-3z\" fill=\"#4A2C1D\"></path>\n              </svg>"
+  },
+  {
+    "hash": "e85a4eccc0",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 935,
+    "svg": "<svg class=\"w-5 h-5 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-label=\"Sunny weather\">\n                  <rect x=\"5\" y=\"5\" width=\"6\" height=\"6\" fill=\"#E8A838\"></rect>\n                  <rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" fill=\"#FFF3D6\"></rect>\n                  <rect x=\"7\" y=\"1\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                  <rect x=\"7\" y=\"13\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                  <rect x=\"1\" y=\"7\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                  <rect x=\"13\" y=\"7\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                  <rect x=\"3\" y=\"3\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                  <rect x=\"11\" y=\"3\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                  <rect x=\"3\" y=\"11\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                  <rect x=\"11\" y=\"11\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n                </svg>"
+  },
+  {
+    "hash": "6c4a9cfcff",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 453,
+    "svg": "<svg class=\"w-4 h-4 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                    <rect x=\"5\" y=\"2\" width=\"6\" height=\"12\" fill=\"#E8A838\"></rect>\n                    <rect x=\"3\" y=\"4\" width=\"10\" height=\"8\" fill=\"#E8A838\"></rect>\n                    <rect x=\"6\" y=\"4\" width=\"4\" height=\"8\" fill=\"#FFF3D6\"></rect>\n                    <rect x=\"7\" y=\"6\" width=\"2\" height=\"4\" fill=\"#E8A838\"></rect>\n                  </svg>"
+  },
+  {
+    "hash": "1cc54fc9d3",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 504,
+    "svg": "<svg class=\"w-5 h-5\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                <rect x=\"2\" y=\"6\" width=\"3\" height=\"4\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"5\" y=\"4\" width=\"2\" height=\"8\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"7\" y=\"2\" width=\"2\" height=\"12\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"11\" y=\"5\" width=\"1\" height=\"6\" fill=\"#5B9A47\"></rect>\n                <rect x=\"13\" y=\"3\" width=\"1\" height=\"10\" fill=\"#5B9A47\"></rect>\n              </svg>"
+  },
+  {
+    "hash": "cefc7587fe",
+    "label": "Settings",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 424,
+    "svg": "<svg class=\"w-5 h-5\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                <rect x=\"6\" y=\"2\" width=\"4\" height=\"12\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"2\" y=\"6\" width=\"12\" height=\"4\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"4\" y=\"4\" width=\"8\" height=\"8\" fill=\"#4A2C1D\"></rect>\n                <rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" fill=\"#F5E6C8\"></rect>\n              </svg>"
+  },
+  {
+    "hash": "cfe028df0b",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 569,
+    "svg": "<svg class=\"w-10 h-10\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"3\" y=\"11\" width=\"2\" height=\"2\" fill=\"#4A2C1D\"></rect>\n              <rect x=\"5\" y=\"9\" width=\"2\" height=\"2\" fill=\"#A87440\"></rect>\n              <rect x=\"7\" y=\"7\" width=\"2\" height=\"2\" fill=\"#A87440\"></rect>\n              <rect x=\"9\" y=\"5\" width=\"2\" height=\"2\" fill=\"#A87440\"></rect>\n              <rect x=\"10\" y=\"3\" width=\"3\" height=\"2\" fill=\"#81765D\"></rect>\n              <rect x=\"12\" y=\"4\" width=\"2\" height=\"3\" fill=\"#4A2C1D\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "3889fe350b",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 568,
+    "svg": "<svg class=\"w-10 h-10\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"3\" y=\"11\" width=\"2\" height=\"2\" fill=\"#4A2C1D\"></rect>\n              <rect x=\"5\" y=\"9\" width=\"2\" height=\"2\" fill=\"#A87440\"></rect>\n              <rect x=\"7\" y=\"7\" width=\"2\" height=\"2\" fill=\"#A87440\"></rect>\n              <rect x=\"9\" y=\"5\" width=\"2\" height=\"2\" fill=\"#A87440\"></rect>\n              <rect x=\"8\" y=\"2\" width=\"4\" height=\"3\" fill=\"#B7AA8E\"></rect>\n              <rect x=\"11\" y=\"3\" width=\"2\" height=\"4\" fill=\"#81765D\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "549f4031e1",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 491,
+    "svg": "<svg class=\"w-10 h-10\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"5\" y=\"6\" width=\"6\" height=\"6\" fill=\"#4F7CAC\"></rect>\n              <rect x=\"6\" y=\"7\" width=\"4\" height=\"4\" fill=\"#7CA5D8\"></rect>\n              <rect x=\"7\" y=\"4\" width=\"4\" height=\"2\" fill=\"#4A2C1D\"></rect>\n              <rect x=\"11\" y=\"7\" width=\"3\" height=\"2\" fill=\"#4F7CAC\"></rect>\n              <rect x=\"3\" y=\"8\" width=\"2\" height=\"3\" fill=\"#4A2C1D\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "3e1973d875",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 415,
+    "svg": "<svg class=\"w-10 h-10\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"4\" y=\"3\" width=\"8\" height=\"10\" fill=\"#F5E6C8\"></rect>\n              <rect x=\"4\" y=\"3\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect>\n              <rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" fill=\"#C94A4A\"></rect>\n              <rect x=\"7\" y=\"5\" width=\"2\" height=\"1\" fill=\"#5B9A47\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "7122c741f2",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 340,
+    "svg": "<svg class=\"w-10 h-10\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"3\" y=\"6\" width=\"10\" height=\"5\" fill=\"#4A2C1D\"></rect>\n              <rect x=\"4\" y=\"7\" width=\"8\" height=\"3\" fill=\"#A87440\"></rect>\n              <rect x=\"11\" y=\"7\" width=\"2\" height=\"3\" fill=\"#F5E6C8\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "72be7e5223",
+    "label": "",
+    "where": [
+      "main-gameplay-hud"
+    ],
+    "len": 645,
+    "svg": "<svg class=\"w-10 h-10\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"5\" y=\"3\" width=\"6\" height=\"2\" fill=\"#5B9A47\"></rect>\n              <rect x=\"4\" y=\"5\" width=\"8\" height=\"5\" fill=\"#C94A4A\"></rect>\n              <rect x=\"5\" y=\"10\" width=\"6\" height=\"2\" fill=\"#C94A4A\"></rect>\n              <rect x=\"6\" y=\"12\" width=\"4\" height=\"1\" fill=\"#C94A4A\"></rect>\n              <rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n              <rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n              <rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "5f14b4b78b",
+    "label": "",
+    "where": [
+      "title-start-menu"
+    ],
+    "len": 438,
+    "svg": "<svg class=\"w-12 h-12 absolute -top-2 -left-2 pointer-events-none\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n          <rect x=\"0\" y=\"0\" width=\"8\" height=\"3\" fill=\"#5B9A47\"></rect>\n          <rect x=\"1\" y=\"3\" width=\"4\" height=\"3\" fill=\"#3D6E2E\"></rect>\n          <rect x=\"0\" y=\"6\" width=\"3\" height=\"4\" fill=\"#5B9A47\"></rect>\n          <rect x=\"2\" y=\"1\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n        </svg>"
+  },
+  {
+    "hash": "a864e0f331",
+    "label": "",
+    "where": [
+      "title-start-menu"
+    ],
+    "len": 442,
+    "svg": "<svg class=\"w-12 h-12 absolute -top-2 -right-2 pointer-events-none\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n          <rect x=\"8\" y=\"0\" width=\"8\" height=\"3\" fill=\"#5B9A47\"></rect>\n          <rect x=\"11\" y=\"3\" width=\"4\" height=\"3\" fill=\"#3D6E2E\"></rect>\n          <rect x=\"13\" y=\"6\" width=\"3\" height=\"4\" fill=\"#5B9A47\"></rect>\n          <rect x=\"12\" y=\"1\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n        </svg>"
+  },
+  {
+    "hash": "bbed57ce9f",
+    "label": "",
+    "where": [
+      "title-start-menu"
+    ],
+    "len": 411,
+    "svg": "<svg class=\"w-5 h-5\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" fill=\"currentColor\" aria-hidden=\"true\">\n          <rect x=\"6\" y=\"2\" width=\"7\" height=\"2\"></rect>\n          <rect x=\"6\" y=\"4\" width=\"2\" height=\"8\"></rect>\n          <rect x=\"11\" y=\"4\" width=\"2\" height=\"7\"></rect>\n          <rect x=\"3\" y=\"10\" width=\"5\" height=\"3\"></rect>\n          <rect x=\"8\" y=\"9\" width=\"5\" height=\"3\"></rect>\n        </svg>"
+  },
+  {
+    "hash": "820674adc7",
+    "label": "",
+    "where": [
+      "village-market"
+    ],
+    "len": 487,
+    "svg": "<svg class=\"w-6 h-6 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n            <rect x=\"2\" y=\"2\" width=\"12\" height=\"4\" fill=\"#C94A4A\"></rect>\n            <rect x=\"4\" y=\"2\" width=\"2\" height=\"4\" fill=\"#FFF3D6\"></rect>\n            <rect x=\"8\" y=\"2\" width=\"2\" height=\"4\" fill=\"#FFF3D6\"></rect>\n            <rect x=\"3\" y=\"6\" width=\"10\" height=\"8\" fill=\"#F5E6C8\"></rect>\n            <rect x=\"6\" y=\"9\" width=\"4\" height=\"5\" fill=\"#4A2C1D\"></rect>\n          </svg>"
+  },
+  {
+    "hash": "4c9a602b62",
+    "label": "Close shop",
+    "where": [
+      "village-market",
+      "backpack-journal"
+    ],
+    "len": 600,
+    "svg": "<svg class=\"w-4 h-4\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" fill=\"currentColor\" aria-hidden=\"true\">\n            <rect x=\"2\" y=\"2\" width=\"2\" height=\"2\"></rect><rect x=\"4\" y=\"4\" width=\"2\" height=\"2\"></rect><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\"></rect>\n            <rect x=\"10\" y=\"4\" width=\"2\" height=\"2\"></rect><rect x=\"12\" y=\"2\" width=\"2\" height=\"2\"></rect>\n            <rect x=\"4\" y=\"10\" width=\"2\" height=\"2\"></rect><rect x=\"2\" y=\"12\" width=\"2\" height=\"2\"></rect>\n            <rect x=\"10\" y=\"10\" width=\"2\" height=\"2\"></rect><rect x=\"12\" y=\"12\" width=\"2\" height=\"2\"></rect>\n          </svg>"
+  },
+  {
+    "hash": "201a4af5f3",
+    "label": "",
+    "where": [
+      "village-market"
+    ],
+    "len": 355,
+    "svg": "<svg class=\"w-4 h-4 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                <rect x=\"5\" y=\"2\" width=\"6\" height=\"12\" fill=\"#E8A838\"></rect>\n                <rect x=\"3\" y=\"4\" width=\"10\" height=\"8\" fill=\"#E8A838\"></rect>\n                <rect x=\"6\" y=\"4\" width=\"4\" height=\"8\" fill=\"#FFF3D6\"></rect>\n              </svg>"
+  },
+  {
+    "hash": "08cd85a57e",
+    "label": "",
+    "where": [
+      "village-market"
+    ],
+    "len": 443,
+    "svg": "<svg class=\"w-8 h-8\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"12\" fill=\"#F5E6C8\"></rect>\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect>\n                    <rect x=\"6\" y=\"6\" width=\"4\" height=\"5\" fill=\"#C94A4A\"></rect>\n                    <rect x=\"7\" y=\"5\" width=\"2\" height=\"1\" fill=\"#5B9A47\"></rect>\n                  </svg>"
+  },
+  {
+    "hash": "e71ccc073d",
+    "label": "",
+    "where": [
+      "village-market"
+    ],
+    "len": 443,
+    "svg": "<svg class=\"w-8 h-8\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"12\" fill=\"#F5E6C8\"></rect>\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect>\n                    <rect x=\"5\" y=\"7\" width=\"6\" height=\"4\" fill=\"#E8A838\"></rect>\n                    <rect x=\"7\" y=\"5\" width=\"2\" height=\"2\" fill=\"#5B9A47\"></rect>\n                  </svg>"
+  },
+  {
+    "hash": "c2544badf0",
+    "label": "",
+    "where": [
+      "village-market"
+    ],
+    "len": 443,
+    "svg": "<svg class=\"w-8 h-8\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"12\" fill=\"#F5E6C8\"></rect>\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect>\n                    <rect x=\"5\" y=\"6\" width=\"6\" height=\"6\" fill=\"#E8A838\"></rect>\n                    <rect x=\"7\" y=\"8\" width=\"2\" height=\"2\" fill=\"#4A2C1D\"></rect>\n                  </svg>"
+  },
+  {
+    "hash": "fd3d646e75",
+    "label": "",
+    "where": [
+      "village-market"
+    ],
+    "len": 526,
+    "svg": "<svg class=\"w-8 h-8\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"12\" fill=\"#F5E6C8\"></rect>\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect>\n                    <rect x=\"7\" y=\"5\" width=\"2\" height=\"2\" fill=\"#5B9A47\"></rect>\n                    <rect x=\"6\" y=\"7\" width=\"4\" height=\"3\" fill=\"#E87D38\"></rect>\n                    <rect x=\"7\" y=\"10\" width=\"2\" height=\"2\" fill=\"#E87D38\"></rect>\n                  </svg>"
+  },
+  {
+    "hash": "9c47588947",
+    "label": "",
+    "where": [
+      "village-market"
+    ],
+    "len": 443,
+    "svg": "<svg class=\"w-8 h-8\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"12\" fill=\"#F5E6C8\"></rect>\n                    <rect x=\"4\" y=\"2\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect>\n                    <rect x=\"7\" y=\"5\" width=\"2\" height=\"1\" fill=\"#5B9A47\"></rect>\n                    <rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" fill=\"#C94A4A\"></rect>\n                  </svg>"
+  },
+  {
+    "hash": "5e11798bdc",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 316,
+    "svg": "<svg class=\"w-4 h-4 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"4\" y=\"2\" width=\"8\" height=\"3\" fill=\"#4A2C1D\"></rect><rect x=\"3\" y=\"5\" width=\"10\" height=\"9\" fill=\"#D9A76A\"></rect><rect x=\"5\" y=\"7\" width=\"6\" height=\"4\" fill=\"#E8A838\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "9f7c416d4e",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 254,
+    "svg": "<svg class=\"w-4 h-4 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"2\" y=\"3\" width=\"6\" height=\"4\" fill=\"#4A2C1D\"></rect><rect x=\"7\" y=\"5\" width=\"2\" height=\"9\" fill=\"#A87440\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "c3ad0f8aa3",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 316,
+    "svg": "<svg class=\"w-4 h-4 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"4\" y=\"5\" width=\"8\" height=\"7\" fill=\"#FFF3D6\"></rect><rect x=\"5\" y=\"3\" width=\"3\" height=\"2\" fill=\"#C94A4A\"></rect><rect x=\"11\" y=\"7\" width=\"2\" height=\"2\" fill=\"#E8A838\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "3a72317d16",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 256,
+    "svg": "<svg class=\"w-4 h-4 shrink-0\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n              <rect x=\"3\" y=\"2\" width=\"10\" height=\"12\" fill=\"#5B9A47\"></rect><rect x=\"5\" y=\"4\" width=\"6\" height=\"8\" fill=\"#F5E6C8\"></rect>\n            </svg>"
+  },
+  {
+    "hash": "3697ce5fd0",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 261,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"3\" y=\"11\" width=\"2\" height=\"2\" fill=\"#4A2C1D\"></rect><rect x=\"5\" y=\"9\" width=\"6\" height=\"2\" fill=\"#A87440\"></rect><rect x=\"10\" y=\"3\" width=\"3\" height=\"3\" fill=\"#81765D\"></rect></svg>"
+  },
+  {
+    "hash": "2370d2524e",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 260,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"3\" y=\"11\" width=\"2\" height=\"2\" fill=\"#4A2C1D\"></rect><rect x=\"5\" y=\"9\" width=\"6\" height=\"2\" fill=\"#A87440\"></rect><rect x=\"9\" y=\"2\" width=\"4\" height=\"4\" fill=\"#B7AA8E\"></rect></svg>"
+  },
+  {
+    "hash": "d098d9f3cb",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 260,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"5\" y=\"6\" width=\"6\" height=\"6\" fill=\"#4F7CAC\"></rect><rect x=\"7\" y=\"4\" width=\"4\" height=\"2\" fill=\"#4A2C1D\"></rect><rect x=\"11\" y=\"7\" width=\"3\" height=\"2\" fill=\"#4F7CAC\"></rect></svg>"
+  },
+  {
+    "hash": "c47338979d",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 561,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\">\n                <rect x=\"5\" y=\"3\" width=\"6\" height=\"2\" fill=\"#5B9A47\"></rect>\n                <rect x=\"4\" y=\"5\" width=\"8\" height=\"5\" fill=\"#C94A4A\"></rect>\n                <rect x=\"5\" y=\"10\" width=\"6\" height=\"2\" fill=\"#C94A4A\"></rect>\n                <rect x=\"6\" y=\"12\" width=\"4\" height=\"1\" fill=\"#C94A4A\"></rect>\n                <rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n                <rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n              </svg>"
+  },
+  {
+    "hash": "81ac9e32b9",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 261,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"3\" y=\"6\" width=\"10\" height=\"5\" fill=\"#4A2C1D\"></rect><rect x=\"4\" y=\"7\" width=\"8\" height=\"3\" fill=\"#A87440\"></rect><rect x=\"11\" y=\"7\" width=\"2\" height=\"3\" fill=\"#F5E6C8\"></rect></svg>"
+  },
+  {
+    "hash": "efa934e010",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 260,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"4\" y=\"3\" width=\"8\" height=\"10\" fill=\"#F5E6C8\"></rect><rect x=\"4\" y=\"3\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect><rect x=\"6\" y=\"6\" width=\"4\" height=\"4\" fill=\"#C94A4A\"></rect></svg>"
+  },
+  {
+    "hash": "4ce6769376",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 260,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"7\" y=\"3\" width=\"2\" height=\"2\" fill=\"#5B9A47\"></rect><rect x=\"3\" y=\"5\" width=\"10\" height=\"7\" fill=\"#E8A838\"></rect><rect x=\"5\" y=\"6\" width=\"2\" height=\"5\" fill=\"#FFF3D6\"></rect></svg>"
+  },
+  {
+    "hash": "afea157114",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 260,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"4\" y=\"2\" width=\"8\" height=\"8\" fill=\"#E8A838\"></rect><rect x=\"6\" y=\"4\" width=\"4\" height=\"4\" fill=\"#4A2C1D\"></rect><rect x=\"7\" y=\"10\" width=\"2\" height=\"4\" fill=\"#5B9A47\"></rect></svg>"
+  },
+  {
+    "hash": "a539f973c8",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 259,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"5\" y=\"6\" width=\"6\" height=\"6\" fill=\"#4F7CAC\"></rect><rect x=\"6\" y=\"4\" width=\"4\" height=\"2\" fill=\"#5B9A47\"></rect><rect x=\"6\" y=\"7\" width=\"2\" height=\"2\" fill=\"#FFF3D6\"></rect></svg>"
+  },
+  {
+    "hash": "1a0c688522",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 260,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"4\" y=\"3\" width=\"8\" height=\"10\" fill=\"#F5E6C8\"></rect><rect x=\"4\" y=\"3\" width=\"8\" height=\"2\" fill=\"#4A2C1D\"></rect><rect x=\"6\" y=\"7\" width=\"4\" height=\"4\" fill=\"#E87D38\"></rect></svg>"
+  },
+  {
+    "hash": "8622d482e3",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 259,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"6\" y=\"4\" width=\"4\" height=\"8\" fill=\"#FFF3D6\"></rect><rect x=\"5\" y=\"6\" width=\"6\" height=\"5\" fill=\"#FFF3D6\"></rect><rect x=\"6\" y=\"6\" width=\"1\" height=\"2\" fill=\"#F5E6C8\"></rect></svg>"
+  },
+  {
+    "hash": "713eaddde9",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 198,
+    "svg": "<svg class=\"w-9 h-9\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\"><rect x=\"4\" y=\"6\" width=\"8\" height=\"6\" fill=\"#81765D\"></rect><rect x=\"5\" y=\"5\" width=\"5\" height=\"2\" fill=\"#B7AA8E\"></rect></svg>"
+  },
+  {
+    "hash": "23a809b93b",
+    "label": "",
+    "where": [
+      "backpack-journal"
+    ],
+    "len": 661,
+    "svg": "<svg class=\"w-16 h-16\" viewBox=\"0 0 16 16\" shape-rendering=\"crispEdges\" aria-hidden=\"true\">\n                <rect x=\"5\" y=\"3\" width=\"6\" height=\"2\" fill=\"#5B9A47\"></rect>\n                <rect x=\"4\" y=\"5\" width=\"8\" height=\"5\" fill=\"#C94A4A\"></rect>\n                <rect x=\"5\" y=\"10\" width=\"6\" height=\"2\" fill=\"#C94A4A\"></rect>\n                <rect x=\"6\" y=\"12\" width=\"4\" height=\"1\" fill=\"#C94A4A\"></rect>\n                <rect x=\"6\" y=\"6\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n                <rect x=\"9\" y=\"8\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n                <rect x=\"7\" y=\"10\" width=\"1\" height=\"1\" fill=\"#FFF3D6\"></rect>\n              </svg>"
+  }
+]

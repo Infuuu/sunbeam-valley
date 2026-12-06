@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cozy Farm — Farm gameplay screen</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  :root{
+    --ink:#2b1a0f;
+    --ink-soft:#4a2f1c;
+    --cream:#f8ecd0;
+    --cream-dark:#e3cf9f;
+    --paper:#f3e2b8;
+    --wood:#8a5a33;
+    --wood-dark:#4e2c18;
+    --leaf:#5e8f3c;
+    --sun:#ffc94a;
+    --A:"assets/stitch_sunbeam_valley_pixel_ui";
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#15100c;font-family:"VT323","Courier New",monospace;color:var(--ink)}
+  .stage{
+    position:relative;width:1280px;height:720px;overflow:hidden;
+    image-rendering:pixelated;user-select:none;
+  }
+  .stage img{image-rendering:pixelated}
+  /* ---------- world ---------- */
+  .ground{position:absolute;inset:0;background:url("assets/stitch_sunbeam_valley_pixel_ui/tile_01/screen.png");background-size:150px auto;image-rendering:pixelated}
+  .ground-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,10,.18),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 70%,rgba(20,10,5,.28))}
+  .path{position:absolute;background:url("assets/stitch_sunbeam_valley_pixel_ui/tile_05/screen.png");background-size:120px auto;image-rendering:pixelated;box-shadow:inset 0 0 0 4px rgba(43,26,15,.25)}
+  .pond{position:absolute;left:34px;top:296px;width:256px;height:152px;background:url("assets/stitch_sunbeam_valley_pixel_ui/tile_26/screen.png");background-size:128px auto;border:6px solid #6d4a2a;border-radius:14px;box-shadow:inset 0 0 0 4px rgba(255,255,255,.18),0 6px 0 rgba(0,0,0,.25)}
+  .pond::after{content:"";position:absolute;inset:14px 20px auto;height:10px;background:rgba(255,255,255,.22)}
+  .plot{position:absolute;width:104px;height:80px;background:url("assets/stitch_sunbeam_valley_pixel_ui/tile_32/screen.png");background-size:cover;image-rendering:pixelated;box-shadow:inset 0 0 0 3px rgba(43,26,15,.35),0 5px 0 rgba(0,0,0,.2)}
+  .plot .crop{position:absolute;bottom:6px;width:44px;height:auto;filter:drop-shadow(0 3px 0 rgba(0,0,0,.25))}
+  .plot .crop:nth-child(1){left:2px}
+  .plot .crop:nth-child(2){right:2px}
+  .spr{position:absolute;height:auto;filter:drop-shadow(0 5px 0 rgba(0,0,0,.22))}
+  /* ---------- HUD ---------- */
+  .hud{position:absolute;z-index:10}
+  .panel{
+    background:linear-gradient(var(--cream),var(--paper));
+    border:4px solid var(--ink);
+    box-shadow:inset 0 0 0 4px #fff7e0,inset -4px -4px 0 var(--cream-dark),0 6px 0 rgba(0,0,0,.32);
+  }
+  .day{left:24px;top:16px;width:300px;height:68px;padding:8px 14px;display:flex;align-items:center;gap:12px}
+  .sun{position:relative;flex:0 0 auto;width:20px;height:20px;background:var(--sun);border:3px solid #c98a1f;box-shadow:0 -8px 0 -4px var(--sun),0 8px 0 -4px var(--sun),-8px 0 0 -4px var(--sun),8px 0 0 -4px var(--sun)}
+  .day .season{font-family:"Pixelify Sans";font-size:22px;font-weight:700;letter-spacing:.5px;line-height:1}
+  .day .sub{font-size:19px;color:var(--ink-soft);margin-top:2px;line-height:1}
+  .coins{right:24px;top:16px;width:196px;height:56px;padding:6px 12px;display:flex;align-items:center;gap:10px;justify-content:flex-end}
+  .coin{width:22px;height:22px;flex:0 0 auto;background:var(--sun);border:3px solid #a86c14;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);box-shadow:inset -4px -4px 0 #d99b22}
+  .coins b{font-family:"Pixelify Sans";font-size:24px;letter-spacing:1px}
+  .energy{right:24px;top:84px;width:196px;padding:8px 12px 10px}
+  .energy .lbl{font-size:17px;letter-spacing:2px;display:flex;justify-content:space-between;margin-bottom:4px}
+  .bar{height:16px;background:#3b2416;border:3px solid var(--ink);box-shadow:inset 0 0 0 2px #1d110a}
+  .bar i{display:block;height:100%;width:72%;background:repeating-linear-gradient(90deg,#7cc24d 0 10px,#5e9f38 10px 16px);box-shadow:inset 0 3px 0 rgba(255,255,255,.35)}
+  .quest{left:50%;top:16px;transform:translateX(-50%);padding:7px 16px;font-size:19px;display:flex;align-items:center;gap:8px}
+  .quest .dot{width:10px;height:10px;background:var(--leaf);border:2px solid var(--ink)}
+  /* ---------- dialog ---------- */
+  .dialog{left:24px;bottom:96px;width:620px;min-height:124px;padding:14px 18px 16px;z-index:10}
+  .nameplate{position:absolute;top:-20px;left:14px;background:var(--wood);color:#ffe9bd;border:4px solid var(--ink);font-family:"Pixelify Sans";font-weight:700;font-size:18px;padding:2px 14px;letter-spacing:1px;box-shadow:inset 0 4px 0 rgba(255,255,255,.18)}
+  .dialog p{font-size:23px;line-height:1.25;margin-top:6px}
+  .dialog .next{position:absolute;right:14px;bottom:8px;font-size:20px;color:var(--ink-soft)}
+  /* ---------- hotbar ---------- */
+  .hotbar{left:50%;bottom:16px;transform:translateX(-50%);display:flex;gap:8px;padding:10px;background:rgba(43,26,15,.55);border:4px solid rgba(43,26,15,.8);box-shadow:inset 0 0 0 3px rgba(255,255,255,.08);z-index:10}
+  .slot{position:relative;width:60px;height:60px;background:#3b2416;border:4px solid #1d110a;box-shadow:inset 0 0 0 3px #6b4a2c;display:flex;align-items:center;justify-content:center}
+  .slot img{width:40px;height:auto;image-rendering:pixelated}
+  .slot .n{position:absolute;right:2px;bottom:0;font-size:16px;color:#ffe9bd;text-shadow:2px 2px 0 #000}
+  .slot .key{position:absolute;left:3px;top:-2px;font-size:14px;color:#b99a6b}
+  .slot.sel{background:#5a3a22;box-shadow:inset 0 0 0 3px #8a5a33,0 0 0 4px var(--sun);transform:translateY(-8px)}
+  .slot.empty{opacity:.75}
+  .slot.empty::after{content:"+";color:#6b4a2c;font-size:26px}
+  /* ---------- polish ---------- */
+  .vignette{position:absolute;inset:0;z-index:9;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,rgba(0,0,0,0) 60%,rgba(25,12,5,.30) 100%)}
+  .watermark{position:absolute;right:10px;bottom:4px;z-index:11;font-size:15px;color:rgba(255,240,210,.55);letter-spacing:1px}
+</style>
+</head>
+<body>
+<div class="stage">
+  <!-- ground -->
+  <div class="ground"></div>
+  <div class="ground-shade"></div>
+  <!-- path -->
+  <div class="path" style="left:560px;top:584px;width:720px;height:104px"></div>
+  <div class="path" style="left:1034px;top:352px;width:116px;height:248px"></div>
+  <!-- pond -->
+  <div class="pond"></div>
+  <!-- farm plots -->
+  <div class="plot" style="left:346px;top:316px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_045/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_064/screen.png" alt="">
+  </div>
+  <div class="plot" style="left:462px;top:316px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_076/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_004/screen.png" alt="">
+  </div>
+  <div class="plot" style="left:578px;top:316px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_011/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_012/screen.png" alt="">
+  </div>
+  <div class="plot" style="left:694px;top:316px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_083/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_050/screen.png" alt="">
+  </div>
+  <div class="plot" style="left:346px;top:412px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_107/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_124/screen.png" alt="">
+  </div>
+  <div class="plot" style="left:462px;top:412px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_054/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_071/screen.png" alt="">
+  </div>
+  <div class="plot" style="left:578px;top:412px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_014/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_021/screen.png" alt="">
+  </div>
+  <div class="plot" style="left:694px;top:412px">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_069/screen.png" alt="">
+    <img class="crop" src="assets/stitch_sunbeam_valley_pixel_ui/flora_105/screen.png" alt="">
+  </div>
+  <!-- house -->
+  <img class="spr" style="left:952px;top:96px;width:262px" src="assets/stitch_sunbeam_valley_pixel_ui/house_01/screen.png" alt="Farmhouse">
+  <!-- trees -->
+  <img class="spr" style="left:18px;top:104px;width:98px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_01/screen.png" alt="">
+  <img class="spr" style="left:140px;top:84px;width:88px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_11/screen.png" alt="">
+  <img class="spr" style="left:246px;top:124px;width:76px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_09/screen.png" alt="">
+  <img class="spr" style="left:14px;top:470px;width:86px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_15/screen.png" alt="">
+  <img class="spr" style="left:828px;top:128px;width:92px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_13/screen.png" alt="">
+  <img class="spr" style="left:880px;top:60px;width:70px" src="assets/stitch_sunbeam_valley_pixel_ui/tree_05/screen.png" alt="">
+  <!-- scattered flora -->
+  <img class="spr" style="left:300px;top:250px;width:34px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_011/screen.png" alt="">
+  <img class="spr" style="left:342px;top:214px;width:30px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_012/screen.png" alt="">
+  <img class="spr" style="left:838px;top:300px;width:30px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_083/screen.png" alt="">
+  <img class="spr" style="left:884px;top:244px;width:28px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_054/screen.png" alt="">
+  <img class="spr" style="left:800px;top:480px;width:32px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_050/screen.png" alt="">
+  <img class="spr" style="left:300px;top:500px;width:26px" src="assets/stitch_sunbeam_valley_pixel_ui/flora_013/screen.png" alt="">
+
+  <!-- HUD -->
+  <div class="hud panel day">
+    <div class="sun"></div>
+    <div>
+      <div class="season">SPRING · DAY 12</div>
+      <div class="sub">Year 1 &nbsp;·&nbsp; 9:40 AM</div>
+    </div>
+  </div>
+  <div class="hud panel quest"><span class="dot"></span> Quest: water 5 crops</div>
+  <div class="hud panel coins"><span class="coin"></span><b>1,240</b></div>
+  <div class="hud panel energy">
+    <div class="lbl"><span>ENERGY</span><span>72 / 100</span></div>
+    <div class="bar"><i></i></div>
+  </div>
+
+  <!-- dialog -->
+  <div class="hud panel dialog">
+    <div class="nameplate">MAYOR MAPLE</div>
+    <p>Morning, farmer! The spring harvest is looking mighty fine. Don't forget to water the sunflowers before noon.</p>
+    <div class="next">▼</div>
+  </div>
+
+  <!-- hotbar -->
+  <div class="hud hotbar">
+    <div class="slot sel"><span class="key">1</span><img src="assets/stitch_sunbeam_valley_pixel_ui/flora_011/screen.png" alt=""><span class="n">12</span></div>
+    <div class="slot"><span class="key">2</span><img src="assets/stitch_sunbeam_valley_pixel_ui/flora_012/screen.png" alt=""><span class="n">8</span></div>
+    <div class="slot"><span class="key">3</span><img src="assets/stitch_sunbeam_valley_pixel_ui/flora_045/screen.png" alt=""><span class="n">24</span></div>
+    <div class="slot"><span class="key">4</span><img src="assets/stitch_sunbeam_valley_pixel_ui/flora_064/screen.png" alt=""><span class="n">5</span></div>
+    <div class="slot"><span class="key">5</span><img src="assets/stitch_sunbeam_valley_pixel_ui/flora_083/screen.png" alt=""><span class="n">9</span></div>
+    <div class="slot"><span class="key">6</span><img src="assets/stitch_sunbeam_valley_pixel_ui/flora_107/screen.png" alt=""><span class="n">3</span></div>
+    <div class="slot"><span class="key">7</span><img src="assets/stitch_sunbeam_valley_pixel_ui/flora_124/screen.png" alt=""><span class="n">1</span></div>
+    <div class="slot empty"><span class="key">8</span></div>
+  </div>
+
+  <div class="vignette"></div>
+  <div class="watermark">COZY FARM · SUNBEAM VALLEY · 1280×720</div>
+</div>
+</body>
+</html>

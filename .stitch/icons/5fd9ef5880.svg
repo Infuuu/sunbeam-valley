@@ -1,0 +1,6 @@
+<svg class="w-5 h-5" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+                <rect x="2" y="3" width="4" height="10" fill="#E8A838"></rect>
+                <rect x="6" y="2" width="4" height="10" fill="#F5E6C8"></rect>
+                <rect x="10" y="3" width="4" height="10" fill="#5B9A47"></rect>
+                <path d="M1 2h5v1h4V2h5v12h-5v-1H6v1H1V2zm1 1v10h3V3H2zm4 0v9h4V3H6zm5 1v9h3V4h-3z" fill="#4A2C1D"></path>
+              </svg>

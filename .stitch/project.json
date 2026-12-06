@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "ui": {
+      "resourceUri": "ui://stitch.googleapis.com/project-viewer",
+      "visibility": [
+        "model",
+        "app"
+      ]
+    }
+  },
+  "content": [
+    {
+      "text": "{\"name\":\"projects/5762635906326306029\",\"title\":\"Sunbeam Valley Pixel UI\",\"visibility\":\"PUBLIC\",\"createTime\":\"2026-12-06T17:12:13.805673Z\",\"updateTime\":\"2026-12-06T17:36:21.185717Z\",\"projectType\":\"DESIGN_V2\",\"thumbnailScreenshot\":{\"name\":\"projects/5762635906326306029/files/15096147270661319110\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ALJJyrBhgtgpc0A6TPsM5nlkEdDOkf4YhrvtFKXB49dSFYwXtmCOTjnOYyqOEN5ixtLMikl8CnDhtUxenkYaalKarVEUIMTNJVrSNsz2ARLkAzCWD19HYxPoV6FIqK0KCgj2zpSyucmfQsz4TN5x45Vyp5gj7fX3ryVcIR5hGl1-DL2GrQwPgGkw7R9P3qge-rHFtQjo8yy6M9sifFfRmdXfTI4qBuw7xHj3yEKKNF_zo_4w\"},\"origin\":\"WEB\",\"designTheme\":{},\"screenInstances\":[{\"id\":\"node_14984188601746874652\",\"x\":-1060,\"width\":960,\"height\":1440,\"label\":\"Sunbeam Valley - Design System\",\"sourceAsset\":\"assets/canvas_node_node_14984188601746874652\",\"type\":\"DESIGN_SYSTEM_INSTANCE\"},{\"id\":\"node_12641990095480975944\",\"sourceScreen\":\"projects/5762635906326306029/screens/node_12641990095480975944\",\"x\":2448,\"width\":1280,\"height\":1024,\"label\":\"Main Gameplay HUD\",\"type\":\"SCREEN_INSTANCE\"},{\"id\":\"node_10208402561912300559\",\"sourceScreen\":\"projects/5762635906326306029/screens/node_10208402561912300559\",\"y\":1224,\"width\":1280,\"height\":1024,\"label\":\"Title / Start Menu\",\"type\":\"SCREEN_INSTANCE\"},{\"id\":\"node_14271685378848151643\",\"sourceScreen\":\"projects/5762635906326306029/screens/node_14271685378848151643\",\"x\":1380,\"y\":1224,\"width\":1280,\"height\":1024,\"label\":\"Village Market & Seed Shop\",\"type\":\"SCREEN_INSTANCE\"},{\"id\":\"node_15919964158758957870\",\"sourceScreen\":\"projects/5762635906326306029/screens/node_15919964158758957870\",\"x\":2760,\"y\":1224,\"width\":1280,\"height\":1024,\"label\":\"Backpack, Crafting & Farm Journal\",\"type\":\"SCREEN_INSTANCE\"}],\"metadata\":{\"userRole\":\"OWNER\"},\"sharingSettings\":{\"permissions\":[{\"id\":\"571408443976\",\"role\":\"OWNER\",\"email\":\"ksharadsingh2004@gmail.com\"}],\"accessType\":\"ANYONE\",\"generalAccessRole\":\"READER\"},\"dataBoundary\":\"CONSUMER_3P\"}",
+      "type": "text"
+    }
+  ],
+  "structuredContent": {
+    "createTime": "2026-12-06T17:12:13.805673Z",
+    "dataBoundary": "CONSUMER_3P",
+    "designTheme": {},
+    "metadata": {
+      "userRole": "OWNER"
+    },
+    "name": "projects/5762635906326306029",
+    "origin": "WEB",
+    "projectType": "DESIGN_V2",
+    "screenInstances": [
+      {
+        "height": 1440,
+        "id": "node_14984188601746874652",
+        "label": "Sunbeam Valley - Design System",
+        "sourceAsset": "assets/canvas_node_node_14984188601746874652",
+        "type": "DESIGN_SYSTEM_INSTANCE",
+        "width": 960,
+        "x": -1060
+      },
+      {
+        "height": 1024,
+        "id": "node_12641990095480975944",
+        "label": "Main Gameplay HUD",
+        "sourceScreen": "projects/5762635906326306029/screens/node_12641990095480975944",
+        "type": "SCREEN_INSTANCE",
+        "width": 1280,
+        "x": 2448
+      },
+      {
+        "height": 1024,
+        "id": "node_10208402561912300559",
+        "label": "Title / Start Menu",
+        "sourceScreen": "projects/5762635906326306029/screens/node_10208402561912300559",
+        "type": "SCREEN_INSTANCE",
+        "width": 1280,
+        "y": 1224
+      },
+      {
+        "height": 1024,
+        "id": "node_14271685378848151643",
+        "label": "Village Market & Seed Shop",
+        "sourceScreen": "projects/5762635906326306029/screens/node_14271685378848151643",
+        "type": "SCREEN_INSTANCE",
+        "width": 1280,
+        "x": 1380,
+        "y": 1224
+      },
+      {
+        "height": 1024,
+        "id": "node_15919964158758957870",
+        "label": "Backpack, Crafting & Farm Journal",
+        "sourceScreen": "projects/5762635906326306029/screens/node_15919964158758957870",
+        "type": "SCREEN_INSTANCE",
+        "width": 1280,
+        "x": 2760,
+        "y": 1224
+      }
+    ],
+    "sharingSettings": {
+      "accessType": "ANYONE",
+      "generalAccessRole": "READER",
+      "permissions": [
+        {
+          "email": "ksharadsingh2004@gmail.com",
+          "id": "571408443976",
+          "role": "OWNER"
+        }
+      ]
+    },
+    "thumbnailScreenshot": {
+      "downloadUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBhgtgpc0A6TPsM5nlkEdDOkf4YhrvtFKXB49dSFYwXtmCOTjnOYyqOEN5ixtLMikl8CnDhtUxenkYaalKarVEUIMTNJVrSNsz2ARLkAzCWD19HYxPoV6FIqK0KCgj2zpSyucmfQsz4TN5x45Vyp5gj7fX3ryVcIR5hGl1-DL2GrQwPgGkw7R9P3qge-rHFtQjo8yy6M9sifFfRmdXfTI4qBuw7xHj3yEKKNF_zo_4w",
+      "name": "projects/5762635906326306029/files/15096147270661319110"
+    },
+    "title": "Sunbeam Valley Pixel UI",
+    "updateTime": "2026-12-06T17:36:21.185717Z",
+    "visibility": "PUBLIC"
+  }
+}

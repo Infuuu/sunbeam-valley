@@ -1,0 +1,445 @@
+{
+  "content": [
+    {
+      "text": "{\"projects\":[{\"name\":\"projects/5762635906326306029\",\"title\":\"Sunbeam Valley Pixel UI\",\"visibility\":\"PUBLIC\",\"createTime\":\"2026-12-06T17:12:13.805673Z\",\"updateTime\":\"2026-12-06T17:36:21.185717Z\",\"projectType\":\"DESIGN_V2\",\"thumbnailScreenshot\":{\"name\":\"projects/5762635906326306029/files/15096147270661319110\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ALJJyrBhgtgpc0A6TPsM5nlkEdDOkf4YhrvtFKXB49dSFYwXtmCOTjnOYyqOEN5ixtLMikl8CnDhtUxenkYaalKarVEUIMTNJVrSNsz2ARLkAzCWD19HYxPoV6FIqK0KCgj2zpSyucmfQsz4TN5x45Vyp5gj7fX3ryVcIR5hGl1-DL2GrQwPgGkw7R9P3qge-rHFtQjo8yy6M9sifFfRmdXfTI4qBuw7xHj3yEKKNF_zo_4w\"},\"origin\":\"WEB\",\"designTheme\":{},\"metadata\":{\"userRole\":\"OWNER\"},\"dataBoundary\":\"CONSUMER_3P\"},{\"name\":\"projects/14914081324424638664\",\"title\":\"Glassmorphic Dashboard UI\",\"visibility\":\"PRIVATE\",\"createTime\":\"2026-05-02T22:03:57.771784Z\",\"updateTime\":\"2026-05-02T22:30:29.695660Z\",\"projectType\":\"TEXT_TO_UI_PRO\",\"thumbnailScreenshot\":{\"name\":\"projects/14914081324424638664/files/c8fb32a0125948feaa906db1b2b517a0\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ALJJyrD09rm6qcoTCNHXnvENOHsKxBzB58jhoWb_EPu5GGgEtZfd_n-TEknfatPWx3ddO-NR4GmZ3fMpvP3UkSgRzD9PPvOfcB33-qT25FBottfOUSNNHTdcDzY41_j9ZvUoNxaTinHZU8rgOB_XDQT3BSUa9NMH7X1jyVZz2jwobcKiI_gilGIlC1OviA31kD_Mj1vixECQdtirzoAXMeBq5tVqmggOoO5Xqclnw_JIBQONb1qQjA7tbMrs-_Q\"},\"origin\":\"STITCH\",\"deviceType\":\"DESKTOP\",\"designTheme\":{\"colorMode\":\"LIGHT\",\"font\":\"INTER\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#6366F1\",\"headlineFont\":\"INTER\",\"bodyFont\":\"INTER\",\"labelFont\":\"INTER\",\"namedColors\":{\"surface_container_highest\":\"#e0e3e5\",\"inverse_surface\":\"#2d3133\",\"on_secondary_fixed_variant\":\"#5516be\",\"on_secondary_container\":\"#fffbff\",\"surface_dim\":\"#d8dadc\",\"primary_container\":\"#6063ee\",\"on_tertiary_fixed_variant\":\"#004395\",\"tertiary\":\"#0058be\",\"primary\":\"#4648d4\",\"secondary\":\"#6b38d4\",\"on_tertiary_container\":\"#fefcff\",\"surface_bright\":\"#f7f9fb\",\"on_tertiary\":\"#ffffff\",\"on_background\":\"#191c1e\",\"tertiary_fixed\":\"#d8e2ff\",\"secondary_fixed_dim\":\"#d0bcff\",\"on_primary_fixed\":\"#07006c\",\"on_secondary_fixed\":\"#23005c\",\"background\":\"#f7f9fb\",\"surface_container_high\":\"#e6e8ea\",\"on_surface_variant\":\"#464554\",\"on_primary\":\"#ffffff\",\"on_surface\":\"#191c1e\",\"surface_container_lowest\":\"#ffffff\",\"tertiary_container\":\"#2170e4\",\"surface_variant\":\"#e0e3e5\",\"on_error\":\"#ffffff\",\"error_container\":\"#ffdad6\",\"outline\":\"#767586\",\"primary_fixed_dim\":\"#c0c1ff\",\"error\":\"#ba1a1a\",\"tertiary_fixed_dim\":\"#adc6ff\",\"on_primary_fixed_variant\":\"#2f2ebe\",\"inverse_on_surface\":\"#eff1f3\",\"inverse_primary\":\"#c0c1ff\",\"surface_tint\":\"#494bd6\",\"surface_container\":\"#eceef0\",\"surface_container_low\":\"#f2f4f6\",\"secondary_fixed\":\"#e9ddff\",\"primary_fixed\":\"#e1e0ff\",\"outline_variant\":\"#c7c4d7\",\"on_secondary\":\"#ffffff\",\"surface\":\"#f7f9fb\",\"on_error_container\":\"#93000a\",\"secondary_container\":\"#8455ef\",\"on_primary_container\":\"#fffbff\",\"on_tertiary_fixed\":\"#001a42\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#6366F1\",\"overrideSecondaryColor\":\"#8B5CF6\",\"overrideTertiaryColor\":\"#3B82F6\",\"overrideNeutralColor\":\"#F8FAFC\",\"spacingScale\":2,\"typography\":{\"body-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.5\"},\"h2\":{\"fontFamily\":\"Inter\",\"fontSize\":\"24px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.3\"},\"label-sm\":{\"fontFamily\":\"Inter\",\"fontSize\":\"11px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\"},\"display\":{\"fontFamily\":\"Inter\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"1.1\",\"letterSpacing\":\"-0.02em\"},\"h1\":{\"fontFamily\":\"Inter\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"-0.01em\"},\"body-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"15px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.5\"},\"label-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"1.4\",\"letterSpacing\":\"0.01em\"}},\"spacing\":{\"unit\":\"8px\",\"gutter\":\"1.5rem\",\"section-margin\":\"3rem\",\"container-padding\":\"2.5rem\",\"card-gap\":\"1rem\"},\"headlineFontFamily\":\"Inter\",\"bodyFontFamily\":\"Inter\",\"labelFontFamily\":\"Inter\"},\"metadata\":{\"userRole\":\"OWNER\"}},{\"name\":\"projects/17016068734486941860\",\"title\":\"Syncra Collaborative Notes Platform\",\"visibility\":\"PRIVATE\",\"createTime\":\"2026-05-02T19:59:18.194175Z\",\"updateTime\":\"2026-05-02T20:06:18.547350Z\",\"projectType\":\"TEXT_TO_UI_PRO\",\"thumbnailScreenshot\":{\"name\":\"projects/17016068734486941860/files/15500bf21e324bb886eefc26bba87bc2\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ALJJyrCEzbNXQ62Vq0bymq2zRdk75dinYJh_55Ch0j8Ld-ZjvOHdJ0jliSlzLUbz2Iz5u3PqwPztMSO7oI5KTNmjxCfVKdTsSj7XK5M9tAiwhYi1ql1TVhViL6t4QU0kLF0WOQr2hsxuXOWUTYTjVLbYZIw67jLCGThIEi03YceoEjYDs8_N0r-Z9m54tOAqjXULtjaUS93ej_tZSMv4ZA6-EK8uuEDo_JAmptaLw8jDjBG3pO1ibebk2FduhYLI\"},\"origin\":\"STITCH\",\"deviceType\":\"DESKTOP\",\"designTheme\":{\"colorMode\":\"DARK\",\"font\":\"INTER\",\"roundness\":\"ROUND_EIGHT\",\"customColor\":\"#8b5cf6\",\"headlineFont\":\"INTER\",\"bodyFont\":\"INTER\",\"labelFont\":\"INTER\",\"namedColors\":{\"surface\":\"#131315\",\"on_error_container\":\"#ffdad6\",\"error\":\"#ffb4ab\",\"on_primary_container\":\"#340080\",\"surface_container\":\"#201f22\",\"on_tertiary_fixed\":\"#2a1700\",\"surface_container_lowest\":\"#0e0e10\",\"inverse_surface\":\"#e5e1e4\",\"on_primary_fixed\":\"#23005c\",\"primary_fixed\":\"#e9ddff\",\"on_secondary_fixed_variant\":\"#005236\",\"primary_fixed_dim\":\"#d0bcff\",\"surface_container_low\":\"#1c1b1d\",\"outline\":\"#958ea0\",\"on_tertiary\":\"#472a00\",\"inverse_on_surface\":\"#313032\",\"tertiary_fixed_dim\":\"#ffb95f\",\"secondary_fixed_dim\":\"#4edea3\",\"tertiary\":\"#ffb95f\",\"surface_dim\":\"#131315\",\"on_secondary_container\":\"#00311f\",\"inverse_primary\":\"#6d3bd7\",\"tertiary_container\":\"#ca8100\",\"error_container\":\"#93000a\",\"secondary_container\":\"#00a572\",\"surface_bright\":\"#39393b\",\"surface_container_highest\":\"#353437\",\"surface_variant\":\"#353437\",\"tertiary_fixed\":\"#ffddb8\",\"on_tertiary_container\":\"#3e2400\",\"on_surface_variant\":\"#cbc3d7\",\"on_secondary_fixed\":\"#002113\",\"on_tertiary_fixed_variant\":\"#653e00\",\"surface_tint\":\"#d0bcff\",\"primary_container\":\"#a078ff\",\"surface_container_high\":\"#2a2a2c\",\"on_surface\":\"#e5e1e4\",\"on_primary\":\"#3c0091\",\"on_error\":\"#690005\",\"on_background\":\"#e5e1e4\",\"on_secondary\":\"#003824\",\"secondary\":\"#4edea3\",\"secondary_fixed\":\"#6ffbbe\",\"on_primary_fixed_variant\":\"#5516be\",\"outline_variant\":\"#494454\",\"primary\":\"#d0bcff\",\"background\":\"#131315\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#8b5cf6\",\"overrideSecondaryColor\":\"#10b981\",\"overrideTertiaryColor\":\"#f59e0b\",\"overrideNeutralColor\":\"#09090b\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontSize\":\"15px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.5\",\"letterSpacing\":\"0\"},\"label-sm\":{\"fontSize\":\"13px\",\"fontWeight\":\"500\",\"lineHeight\":\"1\",\"letterSpacing\":\"0.02em\"},\"h3\":{\"fontSize\":\"24px\",\"fontWeight\":\"500\",\"lineHeight\":\"1.3\",\"letterSpacing\":\"-0.02em\"},\"h2\":{\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.2\",\"letterSpacing\":\"-0.03em\"},\"h1\":{\"fontSize\":\"48px\",\"fontWeight\":\"600\",\"lineHeight\":\"1.1\",\"letterSpacing\":\"-0.04em\"},\"body-lg\":{\"fontSize\":\"18px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.6\",\"letterSpacing\":\"-0.01em\"},\"code\":{\"fontFamily\":\"monospace\",\"fontSize\":\"14px\",\"fontWeight\":\"400\",\"lineHeight\":\"1.5\"}},\"spacing\":{\"panel-padding\":\"24px\",\"unit\":\"4px\",\"stack-gap\":\"12px\",\"gutter\":\"16px\",\"container-margin\":\"32px\"},\"headlineFontFamily\":\"Inter\",\"bodyFontFamily\":\"Inter\",\"labelFontFamily\":\"Inter\"},\"metadata\":{\"userRole\":\"OWNER\"}},{\"name\":\"projects/3761198191796630517\",\"title\":\"Xpromo Playable Ad Integration\",\"visibility\":\"PRIVATE\",\"createTime\":\"2026-04-23T19:17:38.463601Z\",\"updateTime\":\"2026-04-23T19:24:48.865957Z\",\"projectType\":\"TEXT_TO_UI_PRO\",\"thumbnailScreenshot\":{\"name\":\"projects/3761198191796630517/files/8659c4a86f8140e08e0d396e4c5ac0cd\",\"downloadUrl\":\"https://lh3.googleusercontent.com/aida/ALJJyrD8bv4onewGjwNZTniBB1UPYwys_b2DGPADZ7Bj1K7wf6FiNjlpAbs8lpIj_485T2kCP--69mlBNHAXlO3tzGfyfgzWdRVt9ES4ttRQan-WcAzapiO_FsE2Qq6VZn-_uVEOOV8y00Cy_1tuj2eGePkIO8aTXRYtU3zJoZjXlSHPSrpXU6AKMsJEcb_bgi9n7uaj5O95cIDrixwnYzm9Hx3MSyodiEoPnPuJ2Rdk-joAEcEHQd7HHyK40A\"},\"origin\":\"STITCH\",\"deviceType\":\"DESKTOP\",\"designTheme\":{\"colorMode\":\"DARK\",\"font\":\"INTER\",\"roundness\":\"ROUND_FOUR\",\"customColor\":\"#0A192F\",\"headlineFont\":\"INTER\",\"bodyFont\":\"INTER\",\"labelFont\":\"SPACE_GROTESK\",\"namedColors\":{\"surface_tint\":\"#b9c7e4\",\"on_primary_container\":\"#74829d\",\"tertiary_fixed_dim\":\"#c6c6c7\",\"inverse_primary\":\"#515f78\",\"on_secondary\":\"#003739\",\"surface_container\":\"#0e1f3d\",\"on_secondary_container\":\"#006c71\",\"on_tertiary_fixed\":\"#1a1c1c\",\"error_container\":\"#93000a\",\"surface_variant\":\"#253453\",\"inverse_on_surface\":\"#20304f\",\"outline\":\"#8f9097\",\"on_background\":\"#d8e2ff\",\"tertiary\":\"#c6c6c7\",\"surface_container_lowest\":\"#000d27\",\"primary_fixed_dim\":\"#b9c7e4\",\"surface_dim\":\"#011230\",\"on_tertiary_container\":\"#808282\",\"surface_container_high\":\"#192a48\",\"secondary_fixed\":\"#63f7ff\",\"on_tertiary\":\"#2f3131\",\"surface\":\"#011230\",\"on_error_container\":\"#ffdad6\",\"on_tertiary_fixed_variant\":\"#454747\",\"outline_variant\":\"#44474d\",\"secondary_container\":\"#00f4fe\",\"surface_container_highest\":\"#253453\",\"error\":\"#ffb4ab\",\"background\":\"#011230\",\"on_primary_fixed_variant\":\"#39475f\",\"primary\":\"#b9c7e4\",\"on_primary\":\"#233148\",\"inverse_surface\":\"#d8e2ff\",\"on_surface\":\"#d8e2ff\",\"secondary_fixed_dim\":\"#00dce5\",\"surface_container_low\":\"#091b39\",\"secondary\":\"#e6feff\",\"tertiary_fixed\":\"#e2e2e2\",\"primary_container\":\"#0a192f\",\"surface_bright\":\"#293958\",\"on_secondary_fixed_variant\":\"#004f53\",\"on_surface_variant\":\"#c5c6cd\",\"on_secondary_fixed\":\"#002021\",\"primary_fixed\":\"#d6e3ff\",\"on_error\":\"#690005\",\"tertiary_container\":\"#171919\",\"on_primary_fixed\":\"#0d1c32\"},\"colorVariant\":\"FIDELITY\",\"overridePrimaryColor\":\"#0A192F\",\"overrideSecondaryColor\":\"#00F5FF\",\"overrideTertiaryColor\":\"#FFFFFF\",\"overrideNeutralColor\":\"#112240\",\"spacingScale\":2,\"typography\":{\"body-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"16px\",\"fontWeight\":\"400\",\"lineHeight\":\"24px\"},\"headline-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"48px\",\"fontWeight\":\"700\",\"lineHeight\":\"56px\",\"letterSpacing\":\"-0.01em\"},\"display-xl\":{\"fontFamily\":\"Inter\",\"fontSize\":\"80px\",\"fontWeight\":\"800\",\"lineHeight\":\"90px\",\"letterSpacing\":\"-0.02em\"},\"headline-md\":{\"fontFamily\":\"Inter\",\"fontSize\":\"32px\",\"fontWeight\":\"600\",\"lineHeight\":\"40px\"},\"label-caps\":{\"fontFamily\":\"Space Grotesk\",\"fontSize\":\"14px\",\"fontWeight\":\"700\",\"lineHeight\":\"20px\",\"letterSpacing\":\"0.1em\"},\"body-lg\":{\"fontFamily\":\"Inter\",\"fontSize\":\"20px\",\"fontWeight\":\"400\",\"lineHeight\":\"32px\"}},\"spacing\":{\"stack-sm\":\"16px\",\"safe-margin\":\"80px\",\"stack-lg\":\"80px\",\"stack-md\":\"40px\",\"gutter\":\"32px\"}},\"metadata\":{\"userRole\":\"OWNER\"}},{\"name\":\"projects/10558863161196135866\",\"title\":\"PowerPoint Presentation Designer\",\"visibility\":\"PRIVATE\",\"createTime\":\"2026-04-23T19:16:20.046275Z\",\"updateTime\":\"2026-04-23T19:16:26.283010Z\",\"projectType\":\"TEXT_TO_UI_PRO\",\"origin\":\"STITCH\",\"designTheme\":{},\"metadata\":{\"userRole\":\"OWNER\"}}]}",
+      "type": "text"
+    }
+  ],
+  "structuredContent": {
+    "projects": [
+      {
+        "createTime": "2026-12-06T17:12:13.805673Z",
+        "dataBoundary": "CONSUMER_3P",
+        "designTheme": {},
+        "metadata": {
+          "userRole": "OWNER"
+        },
+        "name": "projects/5762635906326306029",
+        "origin": "WEB",
+        "projectType": "DESIGN_V2",
+        "thumbnailScreenshot": {
+          "downloadUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBhgtgpc0A6TPsM5nlkEdDOkf4YhrvtFKXB49dSFYwXtmCOTjnOYyqOEN5ixtLMikl8CnDhtUxenkYaalKarVEUIMTNJVrSNsz2ARLkAzCWD19HYxPoV6FIqK0KCgj2zpSyucmfQsz4TN5x45Vyp5gj7fX3ryVcIR5hGl1-DL2GrQwPgGkw7R9P3qge-rHFtQjo8yy6M9sifFfRmdXfTI4qBuw7xHj3yEKKNF_zo_4w",
+          "name": "projects/5762635906326306029/files/15096147270661319110"
+        },
+        "title": "Sunbeam Valley Pixel UI",
+        "updateTime": "2026-12-06T17:36:21.185717Z",
+        "visibility": "PUBLIC"
+      },
+      {
+        "createTime": "2026-05-02T22:03:57.771784Z",
+        "designTheme": {
+          "bodyFont": "INTER",
+          "bodyFontFamily": "Inter",
+          "colorMode": "LIGHT",
+          "colorVariant": "FIDELITY",
+          "customColor": "#6366F1",
+          "font": "INTER",
+          "headlineFont": "INTER",
+          "headlineFontFamily": "Inter",
+          "labelFont": "INTER",
+          "labelFontFamily": "Inter",
+          "namedColors": {
+            "background": "#f7f9fb",
+            "error": "#ba1a1a",
+            "error_container": "#ffdad6",
+            "inverse_on_surface": "#eff1f3",
+            "inverse_primary": "#c0c1ff",
+            "inverse_surface": "#2d3133",
+            "on_background": "#191c1e",
+            "on_error": "#ffffff",
+            "on_error_container": "#93000a",
+            "on_primary": "#ffffff",
+            "on_primary_container": "#fffbff",
+            "on_primary_fixed": "#07006c",
+            "on_primary_fixed_variant": "#2f2ebe",
+            "on_secondary": "#ffffff",
+            "on_secondary_container": "#fffbff",
+            "on_secondary_fixed": "#23005c",
+            "on_secondary_fixed_variant": "#5516be",
+            "on_surface": "#191c1e",
+            "on_surface_variant": "#464554",
+            "on_tertiary": "#ffffff",
+            "on_tertiary_container": "#fefcff",
+            "on_tertiary_fixed": "#001a42",
+            "on_tertiary_fixed_variant": "#004395",
+            "outline": "#767586",
+            "outline_variant": "#c7c4d7",
+            "primary": "#4648d4",
+            "primary_container": "#6063ee",
+            "primary_fixed": "#e1e0ff",
+            "primary_fixed_dim": "#c0c1ff",
+            "secondary": "#6b38d4",
+            "secondary_container": "#8455ef",
+            "secondary_fixed": "#e9ddff",
+            "secondary_fixed_dim": "#d0bcff",
+            "surface": "#f7f9fb",
+            "surface_bright": "#f7f9fb",
+            "surface_container": "#eceef0",
+            "surface_container_high": "#e6e8ea",
+            "surface_container_highest": "#e0e3e5",
+            "surface_container_low": "#f2f4f6",
+            "surface_container_lowest": "#ffffff",
+            "surface_dim": "#d8dadc",
+            "surface_tint": "#494bd6",
+            "surface_variant": "#e0e3e5",
+            "tertiary": "#0058be",
+            "tertiary_container": "#2170e4",
+            "tertiary_fixed": "#d8e2ff",
+            "tertiary_fixed_dim": "#adc6ff"
+          },
+          "overrideNeutralColor": "#F8FAFC",
+          "overridePrimaryColor": "#6366F1",
+          "overrideSecondaryColor": "#8B5CF6",
+          "overrideTertiaryColor": "#3B82F6",
+          "roundness": "ROUND_EIGHT",
+          "spacing": {
+            "card-gap": "1rem",
+            "container-padding": "2.5rem",
+            "gutter": "1.5rem",
+            "section-margin": "3rem",
+            "unit": "8px"
+          },
+          "spacingScale": 2,
+          "typography": {
+            "body-lg": {
+              "fontFamily": "Inter",
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "lineHeight": "1.5"
+            },
+            "body-md": {
+              "fontFamily": "Inter",
+              "fontSize": "15px",
+              "fontWeight": "400",
+              "lineHeight": "1.5"
+            },
+            "display": {
+              "fontFamily": "Inter",
+              "fontSize": "48px",
+              "fontWeight": "700",
+              "letterSpacing": "-0.02em",
+              "lineHeight": "1.1"
+            },
+            "h1": {
+              "fontFamily": "Inter",
+              "fontSize": "32px",
+              "fontWeight": "600",
+              "letterSpacing": "-0.01em",
+              "lineHeight": "1.2"
+            },
+            "h2": {
+              "fontFamily": "Inter",
+              "fontSize": "24px",
+              "fontWeight": "600",
+              "lineHeight": "1.3"
+            },
+            "label-md": {
+              "fontFamily": "Inter",
+              "fontSize": "13px",
+              "fontWeight": "500",
+              "letterSpacing": "0.01em",
+              "lineHeight": "1.4"
+            },
+            "label-sm": {
+              "fontFamily": "Inter",
+              "fontSize": "11px",
+              "fontWeight": "600",
+              "lineHeight": "1.2"
+            }
+          }
+        },
+        "deviceType": "DESKTOP",
+        "metadata": {
+          "userRole": "OWNER"
+        },
+        "name": "projects/14914081324424638664",
+        "origin": "STITCH",
+        "projectType": "TEXT_TO_UI_PRO",
+        "thumbnailScreenshot": {
+          "downloadUrl": "https://lh3.googleusercontent.com/aida/ALJJyrD09rm6qcoTCNHXnvENOHsKxBzB58jhoWb_EPu5GGgEtZfd_n-TEknfatPWx3ddO-NR4GmZ3fMpvP3UkSgRzD9PPvOfcB33-qT25FBottfOUSNNHTdcDzY41_j9ZvUoNxaTinHZU8rgOB_XDQT3BSUa9NMH7X1jyVZz2jwobcKiI_gilGIlC1OviA31kD_Mj1vixECQdtirzoAXMeBq5tVqmggOoO5Xqclnw_JIBQONb1qQjA7tbMrs-_Q",
+          "name": "projects/14914081324424638664/files/c8fb32a0125948feaa906db1b2b517a0"
+        },
+        "title": "Glassmorphic Dashboard UI",
+        "updateTime": "2026-05-02T22:30:29.695660Z",
+        "visibility": "PRIVATE"
+      },
+      {
+        "createTime": "2026-05-02T19:59:18.194175Z",
+        "designTheme": {
+          "bodyFont": "INTER",
+          "bodyFontFamily": "Inter",
+          "colorMode": "DARK",
+          "colorVariant": "FIDELITY",
+          "customColor": "#8b5cf6",
+          "font": "INTER",
+          "headlineFont": "INTER",
+          "headlineFontFamily": "Inter",
+          "labelFont": "INTER",
+          "labelFontFamily": "Inter",
+          "namedColors": {
+            "background": "#131315",
+            "error": "#ffb4ab",
+            "error_container": "#93000a",
+            "inverse_on_surface": "#313032",
+            "inverse_primary": "#6d3bd7",
+            "inverse_surface": "#e5e1e4",
+            "on_background": "#e5e1e4",
+            "on_error": "#690005",
+            "on_error_container": "#ffdad6",
+            "on_primary": "#3c0091",
+            "on_primary_container": "#340080",
+            "on_primary_fixed": "#23005c",
+            "on_primary_fixed_variant": "#5516be",
+            "on_secondary": "#003824",
+            "on_secondary_container": "#00311f",
+            "on_secondary_fixed": "#002113",
+            "on_secondary_fixed_variant": "#005236",
+            "on_surface": "#e5e1e4",
+            "on_surface_variant": "#cbc3d7",
+            "on_tertiary": "#472a00",
+            "on_tertiary_container": "#3e2400",
+            "on_tertiary_fixed": "#2a1700",
+            "on_tertiary_fixed_variant": "#653e00",
+            "outline": "#958ea0",
+            "outline_variant": "#494454",
+            "primary": "#d0bcff",
+            "primary_container": "#a078ff",
+            "primary_fixed": "#e9ddff",
+            "primary_fixed_dim": "#d0bcff",
+            "secondary": "#4edea3",
+            "secondary_container": "#00a572",
+            "secondary_fixed": "#6ffbbe",
+            "secondary_fixed_dim": "#4edea3",
+            "surface": "#131315",
+            "surface_bright": "#39393b",
+            "surface_container": "#201f22",
+            "surface_container_high": "#2a2a2c",
+            "surface_container_highest": "#353437",
+            "surface_container_low": "#1c1b1d",
+            "surface_container_lowest": "#0e0e10",
+            "surface_dim": "#131315",
+            "surface_tint": "#d0bcff",
+            "surface_variant": "#353437",
+            "tertiary": "#ffb95f",
+            "tertiary_container": "#ca8100",
+            "tertiary_fixed": "#ffddb8",
+            "tertiary_fixed_dim": "#ffb95f"
+          },
+          "overrideNeutralColor": "#09090b",
+          "overridePrimaryColor": "#8b5cf6",
+          "overrideSecondaryColor": "#10b981",
+          "overrideTertiaryColor": "#f59e0b",
+          "roundness": "ROUND_EIGHT",
+          "spacing": {
+            "container-margin": "32px",
+            "gutter": "16px",
+            "panel-padding": "24px",
+            "stack-gap": "12px",
+            "unit": "4px"
+          },
+          "spacingScale": 2,
+          "typography": {
+            "body-lg": {
+              "fontSize": "18px",
+              "fontWeight": "400",
+              "letterSpacing": "-0.01em",
+              "lineHeight": "1.6"
+            },
+            "body-md": {
+              "fontSize": "15px",
+              "fontWeight": "400",
+              "letterSpacing": "0",
+              "lineHeight": "1.5"
+            },
+            "code": {
+              "fontFamily": "monospace",
+              "fontSize": "14px",
+              "fontWeight": "400",
+              "lineHeight": "1.5"
+            },
+            "h1": {
+              "fontSize": "48px",
+              "fontWeight": "600",
+              "letterSpacing": "-0.04em",
+              "lineHeight": "1.1"
+            },
+            "h2": {
+              "fontSize": "32px",
+              "fontWeight": "600",
+              "letterSpacing": "-0.03em",
+              "lineHeight": "1.2"
+            },
+            "h3": {
+              "fontSize": "24px",
+              "fontWeight": "500",
+              "letterSpacing": "-0.02em",
+              "lineHeight": "1.3"
+            },
+            "label-sm": {
+              "fontSize": "13px",
+              "fontWeight": "500",
+              "letterSpacing": "0.02em",
+              "lineHeight": "1"
+            }
+          }
+        },
+        "deviceType": "DESKTOP",
+        "metadata": {
+          "userRole": "OWNER"
+        },
+        "name": "projects/17016068734486941860",
+        "origin": "STITCH",
+        "projectType": "TEXT_TO_UI_PRO",
+        "thumbnailScreenshot": {
+          "downloadUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCEzbNXQ62Vq0bymq2zRdk75dinYJh_55Ch0j8Ld-ZjvOHdJ0jliSlzLUbz2Iz5u3PqwPztMSO7oI5KTNmjxCfVKdTsSj7XK5M9tAiwhYi1ql1TVhViL6t4QU0kLF0WOQr2hsxuXOWUTYTjVLbYZIw67jLCGThIEi03YceoEjYDs8_N0r-Z9m54tOAqjXULtjaUS93ej_tZSMv4ZA6-EK8uuEDo_JAmptaLw8jDjBG3pO1ibebk2FduhYLI",
+          "name": "projects/17016068734486941860/files/15500bf21e324bb886eefc26bba87bc2"
+        },
+        "title": "Syncra Collaborative Notes Platform",
+        "updateTime": "2026-05-02T20:06:18.547350Z",
+        "visibility": "PRIVATE"
+      },
+      {
+        "createTime": "2026-04-23T19:17:38.463601Z",
+        "designTheme": {
+          "bodyFont": "INTER",
+          "colorMode": "DARK",
+          "colorVariant": "FIDELITY",
+          "customColor": "#0A192F",
+          "font": "INTER",
+          "headlineFont": "INTER",
+          "labelFont": "SPACE_GROTESK",
+          "namedColors": {
+            "background": "#011230",
+            "error": "#ffb4ab",
+            "error_container": "#93000a",
+            "inverse_on_surface": "#20304f",
+            "inverse_primary": "#515f78",
+            "inverse_surface": "#d8e2ff",
+            "on_background": "#d8e2ff",
+            "on_error": "#690005",
+            "on_error_container": "#ffdad6",
+            "on_primary": "#233148",
+            "on_primary_container": "#74829d",
+            "on_primary_fixed": "#0d1c32",
+            "on_primary_fixed_variant": "#39475f",
+            "on_secondary": "#003739",
+            "on_secondary_container": "#006c71",
+            "on_secondary_fixed": "#002021",
+            "on_secondary_fixed_variant": "#004f53",
+            "on_surface": "#d8e2ff",
+            "on_surface_variant": "#c5c6cd",
+            "on_tertiary": "#2f3131",
+            "on_tertiary_container": "#808282",
+            "on_tertiary_fixed": "#1a1c1c",
+            "on_tertiary_fixed_variant": "#454747",
+            "outline": "#8f9097",
+            "outline_variant": "#44474d",
+            "primary": "#b9c7e4",
+            "primary_container": "#0a192f",
+            "primary_fixed": "#d6e3ff",
+            "primary_fixed_dim": "#b9c7e4",
+            "secondary": "#e6feff",
+            "secondary_container": "#00f4fe",
+            "secondary_fixed": "#63f7ff",
+            "secondary_fixed_dim": "#00dce5",
+            "surface": "#011230",
+            "surface_bright": "#293958",
+            "surface_container": "#0e1f3d",
+            "surface_container_high": "#192a48",
+            "surface_container_highest": "#253453",
+            "surface_container_low": "#091b39",
+            "surface_container_lowest": "#000d27",
+            "surface_dim": "#011230",
+            "surface_tint": "#b9c7e4",
+            "surface_variant": "#253453",
+            "tertiary": "#c6c6c7",
+            "tertiary_container": "#171919",
+            "tertiary_fixed": "#e2e2e2",
+            "tertiary_fixed_dim": "#c6c6c7"
+          },
+          "overrideNeutralColor": "#112240",
+          "overridePrimaryColor": "#0A192F",
+          "overrideSecondaryColor": "#00F5FF",
+          "overrideTertiaryColor": "#FFFFFF",
+          "roundness": "ROUND_FOUR",
+          "spacing": {
+            "gutter": "32px",
+            "safe-margin": "80px",
+            "stack-lg": "80px",
+            "stack-md": "40px",
+            "stack-sm": "16px"
+          },
+          "spacingScale": 2,
+          "typography": {
+            "body-lg": {
+              "fontFamily": "Inter",
+              "fontSize": "20px",
+              "fontWeight": "400",
+              "lineHeight": "32px"
+            },
+            "body-md": {
+              "fontFamily": "Inter",
+              "fontSize": "16px",
+              "fontWeight": "400",
+              "lineHeight": "24px"
+            },
+            "display-xl": {
+              "fontFamily": "Inter",
+              "fontSize": "80px",
+              "fontWeight": "800",
+              "letterSpacing": "-0.02em",
+              "lineHeight": "90px"
+            },
+            "headline-lg": {
+              "fontFamily": "Inter",
+              "fontSize": "48px",
+              "fontWeight": "700",
+              "letterSpacing": "-0.01em",
+              "lineHeight": "56px"
+            },
+            "headline-md": {
+              "fontFamily": "Inter",
+              "fontSize": "32px",
+              "fontWeight": "600",
+              "lineHeight": "40px"
+            },
+            "label-caps": {
+              "fontFamily": "Space Grotesk",
+              "fontSize": "14px",
+              "fontWeight": "700",
+              "letterSpacing": "0.1em",
+              "lineHeight": "20px"
+            }
+          }
+        },
+        "deviceType": "DESKTOP",
+        "metadata": {
+          "userRole": "OWNER"
+        },
+        "name": "projects/3761198191796630517",
+        "origin": "STITCH",
+        "projectType": "TEXT_TO_UI_PRO",
+        "thumbnailScreenshot": {
+          "downloadUrl": "https://lh3.googleusercontent.com/aida/ALJJyrD8bv4onewGjwNZTniBB1UPYwys_b2DGPADZ7Bj1K7wf6FiNjlpAbs8lpIj_485T2kCP--69mlBNHAXlO3tzGfyfgzWdRVt9ES4ttRQan-WcAzapiO_FsE2Qq6VZn-_uVEOOV8y00Cy_1tuj2eGePkIO8aTXRYtU3zJoZjXlSHPSrpXU6AKMsJEcb_bgi9n7uaj5O95cIDrixwnYzm9Hx3MSyodiEoPnPuJ2Rdk-joAEcEHQd7HHyK40A",
+          "name": "projects/3761198191796630517/files/8659c4a86f8140e08e0d396e4c5ac0cd"
+        },
+        "title": "Xpromo Playable Ad Integration",
+        "updateTime": "2026-04-23T19:24:48.865957Z",
+        "visibility": "PRIVATE"
+      },
+      {
+        "createTime": "2026-04-23T19:16:20.046275Z",
+        "designTheme": {},
+        "metadata": {
+          "userRole": "OWNER"
+        },
+        "name": "projects/10558863161196135866",
+        "origin": "STITCH",
+        "projectType": "TEXT_TO_UI_PRO",
+        "title": "PowerPoint Presentation Designer",
+        "updateTime": "2026-04-23T19:16:26.283010Z",
+        "visibility": "PRIVATE"
+      }
+    ]
+  }
+}

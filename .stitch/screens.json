@@ -1,0 +1,73 @@
+{
+  "_meta": {
+    "ui": {
+      "resourceUri": "ui://stitch.googleapis.com/project-viewer",
+      "visibility": [
+        "model",
+        "app"
+      ]
+    }
+  },
+  "content": [
+    {
+      "text": "{\"screens\":[{\"name\":\"projects/5762635906326306029/screens/node_12641990095480975944\",\"title\":\"Main Gameplay HUD\",\"screenshot\":{},\"htmlCode\":{\"name\":\"projects/5762635906326306029/files/node_12641990095480975944\",\"mimeType\":\"text/html\"},\"width\":\"1280\",\"height\":\"1024\",\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\"},{\"name\":\"projects/5762635906326306029/screens/node_10208402561912300559\",\"title\":\"Title / Start Menu\",\"screenshot\":{},\"htmlCode\":{\"name\":\"projects/5762635906326306029/files/node_10208402561912300559\",\"mimeType\":\"text/html\"},\"width\":\"1280\",\"height\":\"1024\",\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\"},{\"name\":\"projects/5762635906326306029/screens/node_14271685378848151643\",\"title\":\"Village Market & Seed Shop\",\"screenshot\":{},\"htmlCode\":{\"name\":\"projects/5762635906326306029/files/node_14271685378848151643\",\"mimeType\":\"text/html\"},\"width\":\"1280\",\"height\":\"1024\",\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\"},{\"name\":\"projects/5762635906326306029/screens/node_15919964158758957870\",\"title\":\"Backpack, Crafting & Farm Journal\",\"screenshot\":{},\"htmlCode\":{\"name\":\"projects/5762635906326306029/files/node_15919964158758957870\",\"mimeType\":\"text/html\"},\"width\":\"1280\",\"height\":\"1024\",\"deviceType\":\"DESKTOP\",\"screenType\":\"DESIGN\"}]}",
+      "type": "text"
+    }
+  ],
+  "structuredContent": {
+    "screens": [
+      {
+        "deviceType": "DESKTOP",
+        "height": "1024",
+        "htmlCode": {
+          "mimeType": "text/html",
+          "name": "projects/5762635906326306029/files/node_12641990095480975944"
+        },
+        "name": "projects/5762635906326306029/screens/node_12641990095480975944",
+        "screenType": "DESIGN",
+        "screenshot": {},
+        "title": "Main Gameplay HUD",
+        "width": "1280"
+      },
+      {
+        "deviceType": "DESKTOP",
+        "height": "1024",
+        "htmlCode": {
+          "mimeType": "text/html",
+          "name": "projects/5762635906326306029/files/node_10208402561912300559"
+        },
+        "name": "projects/5762635906326306029/screens/node_10208402561912300559",
+        "screenType": "DESIGN",
+        "screenshot": {},
+        "title": "Title / Start Menu",
+        "width": "1280"
+      },
+      {
+        "deviceType": "DESKTOP",
+        "height": "1024",
+        "htmlCode": {
+          "mimeType": "text/html",
+          "name": "projects/5762635906326306029/files/node_14271685378848151643"
+        },
+        "name": "projects/5762635906326306029/screens/node_14271685378848151643",
+        "screenType": "DESIGN",
+        "screenshot": {},
+        "title": "Village Market & Seed Shop",
+        "width": "1280"
+      },
+      {
+        "deviceType": "DESKTOP",
+        "height": "1024",
+        "htmlCode": {
+          "mimeType": "text/html",
+          "name": "projects/5762635906326306029/files/node_15919964158758957870"
+        },
+        "name": "projects/5762635906326306029/screens/node_15919964158758957870",
+        "screenType": "DESIGN",
+        "screenshot": {},
+        "title": "Backpack, Crafting & Farm Journal",
+        "width": "1280"
+      }
+    ]
+  }
+}

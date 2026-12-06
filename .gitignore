@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+
+# Stitch credentials and pulled design files
+.stitch/api-key
+.stitch/designs/
+.stitch/metadata.json
+*.key
